@@ -74,7 +74,7 @@ def main():
     plt.axhline(UMBRAL * 100, color="red", label="Umbral 11 %")
     plt.xlabel("Qubits interceptados por Eve (%)")
     plt.ylabel("Tasa de error QBER (%)")
-    plt.title("BB84: el espía deja huella")
+    plt.title("BB84")
     plt.legend()
     plt.savefig("qber.png", dpi=150)
     print("Gráfica guardada en qber.png")
