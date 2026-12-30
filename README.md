@@ -66,7 +66,7 @@ python bb84.py
 El notebook:
 
 ```bash
-jupyter notebook demo.ipynb
+jupyter notebook bb84_demo.ipynb
 ```
 
 Se abre en el navegador. Dale a **Run → Run All Cells** para que funcionen los desplegables. Para cerrarlo, **Ctrl + C** en la terminal.
