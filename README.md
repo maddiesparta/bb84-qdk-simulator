@@ -1,8 +1,15 @@
 # Simulador de BB84 (Python + Qiskit)
 
-Un script sencillo que simula el protocolo de reparto cuántico de claves **BB84** entre Alice y Bob, añadiendo un espía (Eve) que intercepta los qubits.
+Simulación del protocolo de reparto cuántico de claves **BB84** entre Alice y Bob. Hay una espía, Eve, que intercepta los qubits.
 
-La idea es ver en una gráfica cómo sube el error (**QBER**) cuando alguien intenta espiar la comunicación. Si el error pasa del **11 %**, la clave se descarta.
+![Gráfica QBER](qber.png)
+
+La gráfica muestra cómo sube el error (**QBER**) cuanto más intercepta Eve. Si pasa del **11 %**, la clave se descarta.
+
+## Qué hay en el repo
+
+- `bb84.py`: el script solo, sin explicaciones. Genera la gráfica.
+- `demo.ipynb`: el notebook explicado paso a paso, con un ejemplo interactivo.
 
 ## Qué necesitas
 
@@ -10,17 +17,26 @@ La idea es ver en una gráfica cómo sube el error (**QBER**) cuando alguien int
 pip install qiskit qiskit-aer matplotlib
 ```
 
+Para el notebook, además:
+
+```bash
+pip install notebook ipywidgets
+```
+
 ## Cómo ejecutarlo
+
+El script:
 
 ```bash
 python bb84.py
 ```
 
-Al ejecutarlo:
-1. Muestra por terminal el resultado **sin espía** (`0%`) y **con espía** (`100%`).
-2. Prueba distintos porcentajes de intercepción de Eve (del 0% al 100%).
-3. Guarda la gráfica comparando la simulación con la teoría en `qber.png`.
+1. Muestra el resultado sin espía (0 %) y con espía (100 %).
+2. Prueba distintos porcentajes de intercepción.
+3. Guarda la gráfica en `qber.png`.
 
-## Resultado
+El notebook:
 
-![Gráfica QBER](qber.png)
+```bash
+jupyter notebook demo.ipynb
+```
