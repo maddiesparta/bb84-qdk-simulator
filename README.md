@@ -13,15 +13,43 @@ La gráfica muestra cómo sube el error (**QBER**) cuanto más intercepta Eve. S
 
 ## Qué necesitas
 
-```bash
-pip install qiskit qiskit-aer matplotlib
-```
-
-Para el notebook, además:
+Mejor usar un entorno virtual para no mezclar librerías.
 
 ```bash
-pip install notebook ipywidgets
+python -m venv .venv
 ```
+
+Actívalo en Linux o Mac:
+
+```bash
+source .venv/bin/activate
+```
+
+En Windows (CMD):
+
+```bat
+.venv\Scripts\activate.bat
+```
+
+En Windows (PowerShell):
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Instala las librerías:
+
+```bash
+python -m pip install qiskit qiskit-aer matplotlib notebook ipywidgets
+```
+
+Si sale `No module named pip`, el venv no tiene pip. Pasa por ejemplo si se creó con `uv`. Entonces:
+
+```bash
+uv pip install qiskit qiskit-aer matplotlib notebook ipywidgets
+```
+
+Si no tienes `uv`, ejecuta `python -m ensurepip` y repite la instalación.
 
 ## Cómo ejecutarlo
 
@@ -40,3 +68,5 @@ El notebook:
 ```bash
 jupyter notebook demo.ipynb
 ```
+
+Se abre en el navegador. Dale a **Run → Run All Cells** para que funcionen los desplegables. Para cerrarlo, **Ctrl + C** en la terminal.
