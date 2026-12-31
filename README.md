@@ -1,22 +1,22 @@
-# BB84
+# Simulador de BB84
 
-Simulación del BB84, un protocolo para que Alice y Bob compartan una clave usando qubits. Eve intenta espiar, y cuantos más qubits intercepta más errores aparecen. Si el error (QBER) pasa del 11 %, se tira la clave.
+Simulación del protocolo cuántico BB84, que permite a Alice y Bob compartir una clave secreta. Una espía, Eve, intercepta los qubits: cuantos más intercepta, más sube el error (QBER). Si supera el 11 %, la clave se descarta.
 
-Aquí calculo el error con toda la clave porque es una simulación. En la vida real solo se compara una parte y esos bits se descartan.
+En esta simulación el error se calcula con toda la clave. En la práctica solo se compara una parte, y esos bits se descartan.
 
-## Qué hay
+## Contenido
 
-- `bb84_demo.ipynb`: el notebook con Qiskit, explicado paso a paso.
-- `index.html` y `static/`: lo mismo en una web con sliders (en JavaScript).
+- `bb84_demo.ipynb`: notebook en Python y Qiskit con la explicación paso a paso.
+- `index.html` y `static/`: versión web en JavaScript, con sliders.
 
-La web está aquí: https://maddiesparta.github.io/bb84-qdk-simulator/
+La versión web se puede probar en https://maddiesparta.github.io/bb84-qdk-simulator/
 
-## Para usar el notebook
+## Cómo ejecutar el notebook
 
-Hace falta instalar esto (mejor dentro de un venv):
+Se recomienda usar un entorno virtual. Las librerías necesarias se instalan con:
 
 ```bash
 pip install qiskit qiskit-aer matplotlib notebook ipywidgets
 ```
 
-Luego se abre con `jupyter notebook bb84_demo.ipynb` y se le da a **Run All Cells**.
+Después se abre con `jupyter notebook bb84_demo.ipynb` y se ejecuta con **Run All Cells**.
