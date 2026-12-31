@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>BB84</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="static/style/style.css">
+  </head>
+
+  <body>
+    <div id="main">
+      <h1>Protocolo BB84</h1>
+      <p>Alice y Bob quieren compartir una clave secreta. Si Eve intercepta los qubits puede dejar errores.</p>
+
+      <p>Qubits que intercepta Eve: <b id="texto_eve"></b></p>
+      <input id="prob_eve" type="range" min="0" max="100" value="50">
+      <p>Qubits enviados: <b id="texto_n"></b></p>
+      <input id="n" type="range" min="100" max="5000" step="100" value="1000">
+      <br>
+      <button id="repetir">Repetir</button>
+
+      <h2 id="resultado"></h2>
+      <p id="detalle"></p>
+
+      <h2>Primeros 16 qubits</h2>
+      <p>En gris las bases que no coinciden y en rojo los errores.</p>
+      <div id="contenedor_tabla"><table id="tabla"></table></div>
+
+      <h2>Gráfica</h2>
+      <p>Azul: simulación. Discontinua: teoría. Roja: límite del 11 %.</p>
+      <svg id="grafica" viewBox="0 0 440 260"></svg>
+
+      <h2>Un solo qubit</h2>
+      <p>
+        Bit <select id="bit"><option>0</option><option>1</option></select>
+        Base Alice <select id="base_alice"><option>Z</option><option>X</option></select>
+        Base Bob <select id="base_bob"><option>Z</option><option>X</option></select>
+      </p>
+      <p id="un_qubit"></p>
+    </div>
+
+    <script src="static/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,56 @@
+body {
+  font: normal 1em 'trebuchet ms', arial, sans-serif;
+  background: #FFF;
+  color: #555;
+}
+
+#main {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+h1, h2 {
+  font-family: 'century gothic', arial;
+  color: #000;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+#contenedor_tabla {
+  overflow-x: auto;
+}
+
+table {
+  border-collapse: collapse;
+  text-align: center;
+}
+
+td, th {
+  border: 1px solid #ccc;
+  padding: 4px 7px;
+  white-space: nowrap;
+}
+
+svg {
+  width: 100%;
+  font-size: 12px;
+}
+
+.descartado {
+  color: #bbb;
+}
+
+.error {
+  background: #f4a6a6;
+}
+
+h2.bien {
+  color: green;
+}
+
+h2.mal {
+  color: #c00;
+}

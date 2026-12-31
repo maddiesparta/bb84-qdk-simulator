@@ -11,7 +11,23 @@ La gráfica muestra cómo sube el error (**QBER**) cuanto más intercepta Eve. S
 - `bb84.py`: el script solo, sin explicaciones. Genera la gráfica.
 - `demo.ipynb`: el notebook explicado paso a paso, con un ejemplo interactivo.
 
-## Qué necesitas
+La gráfica muestra cómo sube el error (**QBER**) cuanto más intercepta Eve. Si pasa del **11 %**, la clave se descarta.
+
+**Nota:** aquí el error se calcula con toda la clave porque es una simulación. En la realidad, Alice y Bob solo comparan una parte, y esos bits se descartan porque ya no son secretos.
+
+## Qué hay en el repo
+
+- `bb84.py`: el script solo, sin explicaciones. Genera la gráfica.
+- `bb84_demo.ipynb`: el notebook explicado paso a paso, con un ejemplo interactivo.
+- `index.html` y `static/`: versión web en JavaScript, con sliders.
+
+## Versión web
+
+No hay que instalar nada, abre `index.html` en el navegador.
+
+## Qué necesitas para Python
+
+Mejor usar un entorno virtual para no mezclar librerías.
 
 Mejor usar un entorno virtual para no mezclar librerías.
 
