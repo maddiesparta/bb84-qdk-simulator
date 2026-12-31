@@ -6,13 +6,6 @@ Simulación del protocolo de reparto cuántico de claves **BB84** entre Alice y 
 
 La gráfica muestra cómo sube el error (**QBER**) cuanto más intercepta Eve. Si pasa del **11 %**, la clave se descarta.
 
-## Qué hay en el repo
-
-- `bb84.py`: el script solo, sin explicaciones. Genera la gráfica.
-- `demo.ipynb`: el notebook explicado paso a paso, con un ejemplo interactivo.
-
-La gráfica muestra cómo sube el error (**QBER**) cuanto más intercepta Eve. Si pasa del **11 %**, la clave se descarta.
-
 **Nota:** aquí el error se calcula con toda la clave porque es una simulación. En la realidad, Alice y Bob solo comparan una parte, y esos bits se descartan porque ya no son secretos.
 
 ## Qué hay en el repo
@@ -23,11 +16,11 @@ La gráfica muestra cómo sube el error (**QBER**) cuanto más intercepta Eve. S
 
 ## Versión web
 
-No hay que instalar nada, abre `index.html` en el navegador.
+Se puede probar en https://maddiesparta.github.io/bb84-qdk-simulator/
+
+También se puede abrir `index.html` en el navegador, sin instalar nada.
 
 ## Qué necesitas para Python
-
-Mejor usar un entorno virtual para no mezclar librerías.
 
 Mejor usar un entorno virtual para no mezclar librerías.
 
@@ -35,37 +28,27 @@ Mejor usar un entorno virtual para no mezclar librerías.
 python -m venv .venv
 ```
 
-Actívalo en Linux o Mac:
+Actívalo:
 
 ```bash
-source .venv/bin/activate
-```
-
-En Windows (CMD):
-
-```bat
-.venv\Scripts\activate.bat
-```
-
-En Windows (PowerShell):
-
-```powershell
-.venv\Scripts\Activate.ps1
+source .venv/bin/activate      # Linux o Mac
+.venv\Scripts\activate.bat     # Windows (CMD)
+.venv\Scripts\Activate.ps1     # Windows (PowerShell)
 ```
 
 Instala las librerías:
 
 ```bash
-python -m pip install qiskit qiskit-aer matplotlib notebook ipywidgets
+python -m pip install qiskit qiskit-aer matplotlib
 ```
 
-Si sale `No module named pip`, el venv no tiene pip. Pasa por ejemplo si se creó con `uv`. Entonces:
+Para el notebook, además:
 
 ```bash
-uv pip install qiskit qiskit-aer matplotlib notebook ipywidgets
+python -m pip install notebook ipywidgets
 ```
 
-Si no tienes `uv`, ejecuta `python -m ensurepip` y repite la instalación.
+Si sale `No module named pip` (por ejemplo, si el venv se creó con `uv`), usa `uv pip install` en vez de `python -m pip install`.
 
 ## Cómo ejecutarlo
 
