@@ -1,41 +1,22 @@
- Simulador de BB84
+# BB84
 
-Simulación del protocolo de reparto cuántico de claves **BB84** entre Alice y Bob. Hay una espía, Eve, que intercepta los qubits. Cuanto más intercepta, más sube el error (**QBER**), y si pasa del **11 %** la clave se descarta.
+Simulación del BB84, un protocolo para que Alice y Bob compartan una clave usando qubits. Eve intenta espiar, y cuantos más qubits intercepta más errores aparecen. Si el error (QBER) pasa del 11 %, se tira la clave.
 
-**Nota:** aquí el error se calcula con toda la clave porque es una simulación. En la realidad, Alice y Bob solo comparan una parte, y esos bits se descartan porque ya no son secretos.
+Aquí calculo el error con toda la clave porque es una simulación. En la vida real solo se compara una parte y esos bits se descartan.
 
-## Qué hay en el repo
+## Qué hay
 
-- `bb84_demo.ipynb`: el notebook en Python y Qiskit, explicado paso a paso.
-- `index.html` y `static/`: versión web en JavaScript, con sliders.
+- `bb84_demo.ipynb`: el notebook con Qiskit, explicado paso a paso.
+- `index.html` y `static/`: lo mismo en una web con sliders (en JavaScript).
 
-## Versión web
+La web está aquí: https://maddiesparta.github.io/bb84-qdk-simulator/
 
-Se puede probar en https://maddiesparta.github.io/bb84-qdk-simulator/
+## Para usar el notebook
 
-## Cómo ejecutar el notebook
-
-Mejor usar un entorno virtual para no mezclar librerías.
+Hace falta instalar esto (mejor dentro de un venv):
 
 ```bash
-python -m venv .venv
+pip install qiskit qiskit-aer matplotlib notebook ipywidgets
 ```
 
-Actívalo:
-
-```bash
-source .venv/bin/activate      # Linux o Mac
-.venv\Scripts\activate.bat     # Windows (CMD)
-.venv\Scripts\Activate.ps1     # Windows (PowerShell)
-```
-
-Instala las librerías y ábrelo:
-
-```bash
-python -m pip install qiskit qiskit-aer matplotlib notebook ipywidgets
-jupyter notebook bb84_demo.ipynb
-```
-
-Si sale `No module named pip`, usa `uv pip install` en vez de `python -m pip install`.
-
-Dale a **Run → Run All Cells**
+Luego se abre con `jupyter notebook bb84_demo.ipynb` y se le da a **Run All Cells**.
